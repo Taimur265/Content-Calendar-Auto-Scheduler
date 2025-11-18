@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* FullCalendar customizations */
+.fc {
+  @apply bg-white rounded-lg shadow;
+}
+
+.fc-toolbar-title {
+  @apply text-xl font-semibold text-gray-800;
+}
+
+.fc-button-primary {
+  @apply bg-primary-600 border-primary-600 hover:bg-primary-700;
+}
+
+.fc-event {
+  @apply cursor-pointer;
+}
+
+.fc-event-title {
+  @apply font-medium;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded hover:bg-gray-400;
+}
